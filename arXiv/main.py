@@ -5,7 +5,6 @@ import joblib
 import numpy as np
 import pandas as pd
 
-K = ["FlightDate", "Tail_Number", "Origin", "CRSDepTime"]
 HERE = Path(__file__).resolve().parent
 
 
