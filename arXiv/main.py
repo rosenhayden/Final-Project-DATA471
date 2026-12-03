@@ -34,7 +34,7 @@ def main() -> None:
     bundle = joblib.load(args.model)
     pred = predict(bundle, args.data_dir, args.split)
 
-    out = args.out or Path(f"{args.split}.pred")
+    out = args.out or Path(f"{args.split}_prediction.CT")
     np.savetxt(out, pred, fmt="%d")
 
     ct = args.data_dir / f"{args.split}.CT"
