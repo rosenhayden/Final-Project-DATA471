@@ -4,9 +4,9 @@
 Reproduce results:
 `cd arXiv` 
 
-To train a fresh model:
+To train a fresh submission model:
 `python train.py --data-dir /path/to/data --out /path/to/model.joblib`
 
-To macro f1 on dev (or run test set):
+To evaluate:
 `python main.py --split dev --model model.joblib`
 
