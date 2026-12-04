@@ -1,0 +1,2 @@
+0 on time (<= 15 min late)
+1 delayed (> 15 min late)
